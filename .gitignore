@@ -1,0 +1,14 @@
+# 本地部署凭证（绝不提交给公开仓库）
+.env
+.env.*
+!.env.example
+token.txt
+_deploy/token.txt
+*.pem
+*.key
+
+# 本地环境与缓存
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
